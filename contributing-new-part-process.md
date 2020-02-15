@@ -254,3 +254,18 @@ git log --oneline
 git push origin --delete «projectBranchName»
 git branch --delete «projectBranchName»
 ```
+
+## Going further
+
+Here are a couple of web search links to learn more about using git and github
+
+* [getting started with github](https://duckduckgo.com/?t=ffnt&q=getting+started+with+github&ia=web)
+* [getting started with git](https://duckduckgo.com/?q=getting+started+with+git&t=ffnt&ia=web)
+
+The [git scm](https://git-scm.com/) web site as a [documentation section](https://git-scm.com/doc) with resources for more in depth and focused learning.
+
+Since this is a Fritzing specific reference area, I'll mention that [Sparkfun](https://www.sparkfun.com/) has a [Using github](https://learn.sparkfun.com/tutorials/using-github) tutorial.
+
+Post questions or suggestions to the issues section of fritzing-parts repository, or to the [Fritzing forum](https://forum.fritzing.org/).  You can get to the issues through the "Issues" link at the top of this (or any other fritzing-parts wiki) page.  Posting to issues needs a [github](https://github.com/) account, the forum needs a [Fritzing site](https://fritzing.org/) account.
+
+
