@@ -167,7 +167,7 @@ So the parts are perfect now. Testing is done, and no problems found.  We hope. 
 git status
 ```
 
-Shows information about the currently active branch.  The name of the branch, whether it is up to date with the (linked) remote repos, which files are waiting to be committed, which have been create but not yet added to the branch, which have been modified or moved.  If you are doing **just** what is being described here, there should (only) be "untracked" files for all of your new fzp and svg files, plus renamed svg files moved to obsolete, plus modified files for the fzp files there were moved to obsolete.  Anything else is cause for having a close look, and possible clean-up before proceeding.  Once `git status` shows all, and only, the files you expect for the project:
+Shows information about the currently active branch.  The name of the branch, whether it is up to date with the (linked) remote repos, which files are waiting to be committed, which have been create but not yet added to the branch, which have been modified or moved.  If you are doing **just** what is being described here, there should (only) be "untracked" files for all of your new fzp and svg files, plus renamed svg files moved to obsolete, plus modified files for the fzp files that were moved to obsolete.  Anything else is cause for having a close look, and possible clean-up before proceeding.  Once `git status` shows all, and only, the files you expect for the project:
 
 ```sh
 git add --all
