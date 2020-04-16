@@ -6,6 +6,8 @@ Here are a few places to look to learn more about part creation.  A lot of it is
 * [make your own Fritzing parts](https://learn.sparkfun.com/tutorials/make-your-own-fritzing-parts)
 * [making a part in Fritzing 0.8.7b](http://jacobfenwick.com/making-a-part-in-fritzing-0-8-7b/)
 * [2.1 part file format](https://github.com/fritzing/fritzing-app/wiki/2.1-Part-file-format)
+* [Part Creation Howto: Part 1, Breadboard and PCB](https://forum.fritzing.org/t/part-creation-howto-part-1-breadboard-and-pcb/7692)
+* search [the forum](https://forum.fritzing.org) posts (magnifying glass icon) for `parts howto`
 
 Now for the process around getting the part information where it can be used.  At a high level, the steps are:
 
