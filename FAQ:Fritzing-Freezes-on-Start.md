@@ -10,7 +10,10 @@ Windows
 
 ```
 c:\Users\username\My Documents\Fritzing
+c:\users\username\AppData\Fritzing\roaming\Fritzing
 ```
+
+AppData is a hidden directory, so you need to enable hidden directories in explorer to view and delete that file.
 
 Mac
 
