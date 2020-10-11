@@ -9,3 +9,5 @@ If your search turns up a link to a project on the Fritzing forum, but the link 
 with one that looks like
 `https://fritzing.org/projects/«project-name-with-key-suffix»`
 "«project-name-with-key-suffix»" is the 'slug'.
+
+Almost all of the above, plus more, is included in a Fritzing tutorial video. The video is included in series for creating parts, but [Using Fritzing - Advanced Tips & Tricks - pt4](https://forum.fritzing.org/t/fritzing-part-creation-video-tutorial-series/2647/18) is a direct link to the comment linking to the video. I could not get the video to play in the current (81.0.1) version of Firefox on Fedora 32 (linux), but it played fine in Google Chrome. See the first 4 minutes of the video.
