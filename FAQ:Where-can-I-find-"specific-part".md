@@ -4,7 +4,7 @@ Many similar parts have the same pins, schematic, footprint. Often a different p
 
 Google search is your friend. In your favourite web search engine, enter "fritzing part" followed by keywords that could match what you are looking for. The part number itself is a place to start, but more generic descriptions can also work. When looking through search results, try switching to image view. Often a picture from a project will lead you to either a Fritzing part file, or a Fritzing sketch that contains the part. A Fritzing part can be exported from a sketch, then loaded back into a bin for use in other sketches.
 
-If your search turns up a link to project on the Fritzing forum, but the link is not working, it could be because the link was using direct access to the (old) site file structure. Search bots were scanning those enough to abuse the system, so that was disabled. You may be able to still access the project using the `project slug`. Replace a link that looks like
+If your search turns up a link to a project on the Fritzing forum, but the link is not working, it could be because the link was using direct access to the (old) site file structure. Search bots were scanning those enough to abuse the system, so that was disabled. You may be able to still access the project using the `project slug`. Replace a link that looks like
 `https://fritzing.org/media/fritzing-repo/projects/i/«project-name-with-key-suffix»/fritzing/Fritzing.fzz`
 with one that looks like
 `https://fritzing.org/projects/«project-name-with-key-suffix»`
