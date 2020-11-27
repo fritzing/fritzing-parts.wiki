@@ -21,7 +21,7 @@ In the following details, many of the command steps can be shortened, or entirel
 
 ## Need a [github](https://github.com/) account
 
-Breaking that down, creating the fork starts with having a github account.  Running the Fritzing application does not needed an account.  The parts database can be read and downloaded from github without an account.  But to create a fork, or send the request to add your updates, needs an account.  Start at the [github home page](https://github.com/) and sign up.  There are other tutorials for working with github.  I am not going to try to duplicate or replace them here.  But here is a [link that does a web search](https://duckduckgo.com/?q=getting+started+with+github&t=ffnt&ia=web) that provides places to start.  If all you are using github for is sending updates to the fritzing parts library, you can skip most of that.  The minimal details needed will be provided here.
+Breaking that down, creating the fork starts with having a github account.  Running the Fritzing application does not needed an account.  The parts database can be read and downloaded from github without an account.  But to create a fork, or send the request to add your updates, needs an account.  Start at the [github home page](https://github.com/) and sign up.  There are other tutorials for working with github.  I am not going to try to duplicate or replace them here.  But here is a [link that does a web search](https://duckduckgo.com/?q=getting+started+with+github&t=ffnt&ia=web) that provides places to start.  If all you are using github for is sending updates to the fritzing parts library, most of that can be skipped.  The minimal details needed will be provided here.
 
 ## Fork the [Fritzing parts library] repository
 
@@ -39,9 +39,9 @@ That is all that really needs to be done on github.  You could log out and close
 
 ## install git client
 
-You will need a [git](https://git-scm.com/) client on your machine, to access the content on github, and send changes back.  There are multiple options, and variations for different operating systems.  This is not about installing git, so I am not going to try to provide details here.  This documentation assumes you are working with a basic command line version of git.  The link above points to the main git page as a place to start.  Web searches for "install git" plus your operating system (windows, mac, linux) should provide the details you need.  If you are unsure, this is probably the place to start.  Get git installed before bothering to create a github account.
+A [git](https://git-scm.com/) client will be needed on your machine, to access the content on github, and send changes back.  There are multiple options, and variations for different operating systems.  This is not about installing git, so I am not going to try to provide details here.  This documentation assumes working with a basic command line version of git.  The link above points to the main git page as a place to start.  Web searches for "install git" plus your operating system (windows, mac, linux) should provide the needed details.  If unsure, this is probably the place to start.  Get git installed before bothering to create a github account.
 
-You also need to do a little configuration, so that git knows how to present you for some commands, and how to ask for information when needed.  [Getting Started - First-Time Git Setup](https://git-scm.com/book/en/v2/Getting-Started-First-Time-Git-Setup) has the general commands and descriptions needed.  You do not actually need to set the editor, if you always use the one line commit command described here.  But if you want to have multiple lines in the commit message, the editor is needed too.  The last configuration in the list, for push.default, is not included on the reference page.  I use it because it makes my documented push workflow simpler.  The setting is actually the default, but this *makes sure* that the git commands only work on one branch at a time.
+A little configuration is needed, so that git knows how to present you for some commands, and how to ask for information when needed.  [Getting Started - First-Time Git Setup](https://git-scm.com/book/en/v2/Getting-Started-First-Time-Git-Setup) has the general commands and descriptions needed.  The editor does not need to be set, if the one line commit command described here is always used.  But to have multiple lines in the commit message, the editor is needed too.  The last configuration in the list, for push.default, is not included on the reference page.  I use it because it makes my documented push workflow simpler.  The setting is actually the default, but this *makes sure* that the git commands only work on one branch at a time, unless options (not described here) are added.
 
 ```sh
 git config --global user.name "The Name You Want to be Known By"
@@ -52,13 +52,13 @@ git config --global push.default simple
 
 ## clone forked repository
 
-With git installed, open a command line (cli) window, and change the directory to where you want to put the project folder (or folders) for you Fritzing parts.  As a quick check, type
+With git installed, open a command line (cli) window, and change the directory to where the project folder (or folders) for the Fritzing parts is to be created.  As a quick check, type
 
 ```sh
 git --version
 ```
 
-to make sure that git is installed and running from your cli window.  Mine currently shows `git version 2.24.1`  Some installations (on windows) need to have the cli windows opened a special way before git can be used.  I am not going to get into all of the git version differences and problems over time.  This assumes you have a sufficiently recent version.
+to make sure that git is installed and running from your cli window.  Mine currently shows `git version 2.24.1`  Some installations (on windows) need to have the cli windows opened a special way before git can be used.  I am not going to get into all of the git version differences and problems over time.  This assumes using a sufficiently recent version.
 
 Type "git clone " followed by the url for your forked fritzing-parts repository on github, followed by "--branch develop".  This is where the browser window comes in handy.  A few lines down, on the right hand side, is a green drop down button that says "Clone or download".  Clicking that opens a widget that should say "Clone with HTTPS".  Clicking the clipboard icon copies the path to the repository into your operating system clipboard buffer.  So the **easy** way to do this is:
 
@@ -70,13 +70,13 @@ Type "git clone " followed by the url for your forked fritzing-parts repository 
 
 The method to paste to a cli windows varies depending on operating system, and a few other variations, but in most cases, right click (cmd click on mac) in the window brings up a context menu with a paste option.
 
-You can also just type the whole thing in manually.  It looks like:
+The whole thing can also be typed in manually.  It looks like:
 
 ```sh
 git clone https://github.com/«yourUserName»/fritzing-parts.git --branch develop
 ```
 
-That will create a folder named "fritzing-parts" within the current folder for the cli window, and copy the parts information from the develop branch on github into it.  It shows progress information as it goes, but within a minute or 2 (depending or your Internet speed) should end up with something like:
+That will create a folder named "fritzing-parts" within the current folder for the cli window, and copy the parts information from the develop branch on github into it.  It shows progress information as it goes, but within a minute or 2 (depending on Internet connection speed) should end up with something like:
 
 ```log
 Cloning into 'fritzing-parts'...
@@ -88,11 +88,11 @@ Receiving objects: 100% (18416/18416), 138.62 MiB | 3.39 MiB/s, done.
 Resolving deltas: 100% (12770/12770), done.
 ```
 
-The actual numbers will change, depending on what changes have already been done to the repository since I created the example.  It could also vary some depending on the version of git being used.
+The actual numbers will change, depending on what changes have already been done to the repository since the example was created.  It could also vary some depending on the version of git being used.
 
 The "--branch develop" at the end is not part of the default clone command.  But it makes the branch that is needed for parts creation immediately available locally.
 
-Move into the fritzing-parts folder with the cli (cd fritzing-parts).  This is where you will do most (probably all) of the git commands to manage your created part files, and get updates from (synchronize with) the fritzing/fritzing-parts repository.  That is needed, because at various times, you are going to want to get the latest information that has been added by other people.  This folder is where you can point the Fritzing app, to reference the parts stored here.  Your own, the ones initially forked and cloned, and any added (or changed) that have been synchronized.  Telling Fritzing to use this folder as the parts library is the usual (easy) way to test your creations.  This documentation is not about that process, so I'll just say that with recent versions of Fritzing, starting the application from the command line, with something like
+Move into the fritzing-parts folder with the cli (cd fritzing-parts).  This is where most (probably all) of the git commands will be run, to manage created part files, and get updates from (synchronize with) the fritzing/fritzing-parts repository.  That is needed, because at various times, the latest information that has been added by other people could be wanted.  This folder is where you can point the Fritzing app, to reference the parts stored here.  Your own, the ones initially forked and cloned, and any added (or changed) that have been synchronized.  Telling Fritzing to use this folder as the parts library is the usual (easy) way to test your creations.  This documentation is not about that process, so I'll just say that with recent versions of Fritzing, starting the application from the command line, with something like
 
 ```sh
 fritzing --parts "/path/to/your/fritzing-parts"
@@ -147,7 +147,7 @@ If there are no changes to the develop branch in fritzing/frizting-parts, since 
 git push
 ```
 
-can be run.  That sends the synchronized branch to your forked copy of the repo.  This is optional, because the new branch creation is going to be based on the local develop branch.  It does not *hurt* to push, and can be useful if you are going to clone the forked repo some place else.  It will keep the branch on the forked repo synchronized with upstream, in addition to the local branch.
+can be run.  That sends the synchronized branch to your forked copy of the repo.  This is optional, because the new branch creation is going to be based on the local develop branch.  It does not *hurt* to push, and can be useful if the forked repo is going to be clone some place else.  It will keep the branch on the forked repo synchronized with upstream, in addition to the local branch.
 
 ## a new part creation project
 
@@ -167,7 +167,7 @@ So the parts are perfect now. Testing is done, and no problems found.  We hope. 
 git status
 ```
 
-Shows information about the currently active branch.  The name of the branch, whether it is up to date with the (linked) remote repos, which files are waiting to be committed, which have been create but not yet added to the branch, which have been modified or moved.  If you are doing **just** what is being described here, there should (only) be "untracked" files for all of your new fzp and svg files, plus renamed svg files moved to obsolete, plus modified files for the fzp files that were moved to obsolete.  Anything else is cause for having a close look, and possible clean-up before proceeding.  Once `git status` shows all, and only, the files you expect for the project:
+Shows information about the currently active branch.  The name of the branch, whether it is up to date with the (linked) remote repos, which files are waiting to be committed, which have been create but not yet added to the branch, which have been modified or moved.  If doing **just** what is being described here, there should (only) be "untracked" files for all of your new fzp and svg files, plus renamed svg files moved to obsolete, plus modified files for the fzp files that were moved to obsolete.  Anything else is cause for having a close look, and possible clean-up before proceeding.  Once `git status` shows all, and only, the files expected for the project:
 
 ```sh
 git add --all
@@ -181,15 +181,15 @@ That adds all of the changes that `git status` showed to the "staging area" of t
 
 Your creation is now sitting in a branch on your forked repo on github.  But fritzing/fritzing-parts does not know anything about it yet.  You need to tell upstream to look at it, and ask to have it added to the fritzing/fritzing-parts repo.  That is done using a pull request.
 
-Login to github, and go to the page for your forked fritzing-parts repository.  That will be a url like "https://github.com/«YourUserName»/fritzing-parts".  A few lines down from the top is line with "Branch: «some_name»" "New pull request".  Click the branch drop down, and select «projectBranchName».  Then click the "New Pull request" button.  The `git push` command also probably reported the url to the pull quest page, so you could have just copied and pasted that after logging in to github.
+Login to github, and go to the page for your forked fritzing-parts repository.  That will be a url like "https://github.com/«YourUserName»/fritzing-parts".  A few lines down from the top is line with "Branch: «some_name»" "New pull request".  Click the branch drop down, and select «projectBranchName».  Then click the "New Pull request" button.  The `git push` command also probably reported the url to the pull request page, so that could have just been copied and pasted  after logging in to github.
 
-All of the fields should already be filled in correctly here, but make sure.  The "base repository" should be "fritzing/fritzing-parts".  The base is "develop".  The head repository is your fork, "«YourUserName»/fritzing-parts", and compare is «projectBranchName».  Fill in some description information, so the maintainers have some idea about what you are asking to add, and why, then send it off.  And wait.  The maintainers need to get the request, review it, decide if it can be accepted as is, maybe do some of their own testing, or request more information or changes first.  Unless you have disabled a lot of things, you should get email notifications about what is happening.  You get the notifications faster if you stay logged in to github.
+All of the fields should already be filled in correctly here, but make sure.  The "base repository" should be "fritzing/fritzing-parts".  The base is "develop".  The head repository is your fork, "«YourUserName»/fritzing-parts", and compare is «projectBranchName».  Fill in some description information, so the maintainers have some idea about what changes will be added, and why, then send it off.  And wait.  The maintainers need to get the request, review it, decide if it can be accepted as is, maybe do some of their own testing, or request more information or changes first.  Unless a lot of things (on github) have been disabled, you should get email notifications about what is happening.  You get the notifications faster if you stay logged in to github.
 
-Depending what they ask, you might need to use more git commands.  I am not (at least yet) going to try to anticipate what that might be.  Do some reading, and ask for help when that happens.  That is not part of the main flow I am documenting here.
+Depending what they ask, you might need to use more git commands.  I am not (at least yet) going to try to anticipate what that might be.  Do some reading, and ask for help when that happens.  That is not part of the main flow being documenting here.
 
 ## clean-up
 
-Your pull request has been accepted and implemented.  Your parts are now in the "develop" branch of "fritzing/fritzing-parts"  Users of the Fritzing app can not see them yet.  That has to wait until the maintainers merge develop changes into master.  But that is out of your hands now.  A synchronization with the upstream develop branch brings your parts, and possibly others, into your local develop branch.  That can be a final check before you delete the working project branch, and create a new one of for the next project.
+Your pull request has been accepted and implemented.  Your parts are now in the "develop" branch of "fritzing/fritzing-parts"  Users of the Fritzing app can not see them yet.  That has to wait until the maintainers merge develop changes into master.  But that is out of your hands now.  A synchronization with the upstream develop branch brings your parts, and possibly others, into your local develop branch.  That can be a final check before deleting the working project branch, and create a new one for the next project.
 
 ```sh
 git checkout develop
@@ -207,11 +207,11 @@ git push origin --delete «projectBranchName»
 git branch -d «projectBranchName»
 ```
 
-The local clone is now "clean" again.  Ready to start your next part creation (ad)venture.  You do not **need** to wait until here to start another project.  Once the commit is done for one branch, another working branch can be created and used in the same repository clone.  It does become more of a hassle though to switch back to that branch once edits have been done in the new one.  You can not checkout a different branch while there are uncommitted edits in the current one.  Which means committing the work in progress, stashing it, or cloning a new copy of the repo to get access to the other branch.  All of which is outside of the scope of the current document.
+The local clone is now "clean" again.  Ready to start your next part creation (ad)venture.  You do not **need** to wait until here to start another project.  Once the commit is done for one branch, another working branch can be created and used in the same repository clone.  It does become more of a hassle though to switch back to that branch once edits have been done in the new one.  A different branch can not be checked out while there are uncommitted edits in the current one.  Which means committing the work in progress, stashing it, or cloning a new copy of the repo to get access to the other branch.  All of which is outside of the scope of the current document.
 
 ## summary
 
-Once you have a feel for the process, this section provides a summary showing the commands needed at each stage.  Use it as a quick reference, so see the commands need for the current stage of your project.
+Once you have a feel for the process, this section provides a summary showing the commands needed at each stage.  Use it as a quick reference, to see the commands need for the current stage of your project.
 
 One time only steps
 
@@ -264,10 +264,10 @@ Here are a couple of web search links to learn more about using git and github
 * [getting started with github](https://duckduckgo.com/?t=ffnt&q=getting+started+with+github&ia=web)
 * [getting started with git](https://duckduckgo.com/?q=getting+started+with+git&t=ffnt&ia=web)
 
-The [git scm](https://git-scm.com/) web site as a [documentation section](https://git-scm.com/doc) with resources for more in depth and focused learning.
+The [git scm](https://git-scm.com/) web site has a [documentation section](https://git-scm.com/doc) with resources for more in depth and focused learning.
 
 Since this is a Fritzing specific reference area, I'll mention that [Sparkfun](https://www.sparkfun.com/) has a [Using github](https://learn.sparkfun.com/tutorials/using-github) tutorial.
 
-Post questions or suggestions to the issues section of fritzing-parts repository, or to the [Fritzing forum](https://forum.fritzing.org/).  You can get to the issues through the "Issues" link at the top of this (or any other fritzing-parts wiki) page.  Posting to issues needs a [github](https://github.com/) account, the forum needs a [Fritzing site](https://fritzing.org/) account.
+Post questions or suggestions to the issues section of the fritzing-parts repository, or to the [Fritzing forum](https://forum.fritzing.org/).  You can get to the issues through the "Issues" link at the top of this (or any other fritzing-parts wiki) page.  Posting to issues needs a [github](https://github.com/) account, the forum needs a [Fritzing site](https://fritzing.org/) account.
 
 
