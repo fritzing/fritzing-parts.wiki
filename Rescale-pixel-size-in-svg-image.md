@@ -6,7 +6,7 @@ Here is another way to rescale a drawing. Actually this is NOT 'rescaling' as su
 
 Summary:
 
-* calculate the multiplication factor to get from the viewBox from the to desired values
+* calculate the multiplication factor to get the viewBox from the current to desired values
 * add a wrapper group element with only scaling
 * change the viewBox to match
 * using Inkscape ungroup to propagate the scale down to the group contents
@@ -14,7 +14,7 @@ Summary:
 
 More step by step details, with reasoning.
 
-Starting from a basic fritzing view svg that happens to be done with 72 ppi, with a structure like:
+Starting from a basic Fritzing view svg that happens to be done with 72 ppi, with a structure like:
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
