@@ -108,7 +108,7 @@ When initially cloned, the local git repository only knows about its own content
 git remote -v
 ```
 
-Should currently show 2 lines.  Both of them for "origin" with the url that that the local repo was cloned from.  Your forked repo on github.  To tell the local repo about fritzing/fritzing-parts, typically called "upstream" (the parent of the origin), enter
+Should currently show 2 lines.  Both of them for "origin" with the url that the local repo was cloned from.  Your forked repo on github.  To tell the local repo about fritzing/fritzing-parts, typically called "upstream" (the parent of the origin), enter
 
 ```sh
 git remote add upstream https://github.com/fritzing/fritzing-parts
@@ -147,7 +147,7 @@ If there are no changes to the develop branch in fritzing/frizting-parts, since 
 git push
 ```
 
-can be run.  That sends the synchronized branch to your forked copy of the repo.  This is optional, because the new branch creation is going to be based on the local develop branch.  It does not *hurt* to push, and can be useful if the forked repo is going to be clone some place else.  It will keep the branch on the forked repo synchronized with upstream, in addition to the local branch.
+can be run.  That sends the synchronized branch to your forked copy of the repo.  This is optional, because the new branch creation is going to be based on the local develop branch.  It does not *hurt* to push, and can be useful if the forked repo is going to be cloned someplace else.  It will keep the branch on the forked repo synchronized with upstream, in addition to the local branch.
 
 ## a new part creation project
 
